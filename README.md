@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Dhairya 👋
 
-<!--
-**Dexter1Codes/Dexter1Codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate focused on **application security** — web
+vulnerability research, hands-on exploitation, and secure-development thinking.
 
-Here are some ideas to get you started:
+🔭 **Currently:** working through the PortSwigger Web Security Academy and
+building professional-style penetration test reports.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 **Focus:** Web app & API security — SQLi, XSS, access control / IDOR, SSRF,
+JWT attacks, and clear remediation reporting.
+
+🛠️ **Tools:** Burp Suite · Nmap · ffuf · Nuclei · Semgrep · Python · Bash
+
+📂 **Start here:**
+- [appsec-portfolio](https://github.com/Dexter1Codes/appsec-portfolio) — curated assessments & writeups
+- [from-scratch-to-shell](https://github.com/Dexter1Codes/from-scratch-to-shell) — my hands-on learning journal
+
+📫 **Reach me:** dhairyaupadhyay19@outlook.com
