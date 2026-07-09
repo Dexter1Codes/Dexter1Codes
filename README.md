@@ -6,7 +6,7 @@ vulnerability research, hands-on exploitation, and secure-development thinking.
 🔭 **Currently:** working through the PortSwigger Web Security Academy and
 building professional-style penetration test reports.
 
-🎯 **Focus:** Web app & API security — SQLi, XSS, access control / IDOR, SSRF,
+🎯 **Focus:** Web app & API security, SQLi, XSS, access control / IDOR, SSRF,
 JWT attacks, and clear remediation reporting.
 
 🛠️ **Tools:** Burp Suite · Nmap · ffuf · Nuclei · Semgrep · Python · Bash
