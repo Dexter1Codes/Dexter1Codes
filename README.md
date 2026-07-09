@@ -1,6 +1,6 @@
 ### Hi, I'm Dhairya 👋
 
-Computer Science undergraduate focused on **application security** — web
+Computer Science undergraduate focused on **application security**  web
 vulnerability research, hands-on exploitation, and secure-development thinking.
 
 🔭 **Currently:** working through the PortSwigger Web Security Academy and
