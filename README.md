@@ -27,7 +27,6 @@ Auction Session. I own the backend, the React dashboard and the data-integrity l
 | Project | What it shows |
 |---|---|
 | **[flask-appsec-playground](https://github.com/Dexter1Codes/flask-appsec-playground)** | Multi-user notes REST API deployed on Render. I built it, exploited IDOR and broken function-level authorization against the live app, then fixed both with a single central ownership check. Vulnerable versions are preserved as git tags, so every fix can be compared. `Flask` `SQLAlchemy` `Flask-Login` `pytest` |
-| **[appsec-portfolio](https://github.com/Dexter1Codes/appsec-portfolio)** | Vulnerability writeups (SQL injection, XSS) focused on root cause and the developer-side fix, not just payloads. |
 | **[from-scratch-to-shell](https://github.com/Dexter1Codes/from-scratch-to-shell)** | My hands-on learning journal: web vulnerabilities, recon and privilege escalation labs. |
 
 ---
