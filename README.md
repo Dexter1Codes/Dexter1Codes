@@ -27,6 +27,7 @@ Auction Session. I own the backend, the React dashboard and the data-integrity l
 | Project | What it shows |
 |---|---|
 | **[flask-appsec-playground](https://github.com/Dexter1Codes/flask-appsec-playground)** | Multi-user notes REST API deployed on Render. I built it, exploited IDOR and broken function-level authorization against the live app, then fixed both with a single central ownership check. Vulnerable versions are preserved as git tags, so every fix can be compared. `Flask` `SQLAlchemy` `Flask-Login` `pytest` |
+| **[Dux-charts](https://github.com/Dexter1Codes/DuxCharts)** | An educational market-intelligence platform for NSE instruments. Research and simulation only: it places no orders and gives no buy or sell advice
 | **[from-scratch-to-shell](https://github.com/Dexter1Codes/from-scratch-to-shell)** | My hands-on learning journal: web vulnerabilities, recon and privilege escalation labs. |
 
 ---
