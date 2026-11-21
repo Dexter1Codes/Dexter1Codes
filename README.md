@@ -14,7 +14,7 @@ authorization checks in one place, validated input, and tests that prove a fix h
 
 ### Currently building
 
-**Market Intelligence Platform** (university capstone, team of three)
+**Market Intelligence Platform** 
 An educational analysis platform for NIFTY, BANK NIFTY and selected stocks: market
 indicators, "days like today" historical comparison, and a study of NSE's new Closing
 Auction Session. I own the backend, the React dashboard and the data-integrity layer.
